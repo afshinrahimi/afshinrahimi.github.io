@@ -1,0 +1,7 @@
+{%- comment -%} Prints an author list with the site owner's name in bold. {%- endcomment -%}
+{%- assign authors = include.authors -%}
+{%- for n in site.self_names -%}
+  {%- capture bold -%}<strong class="me">{{ n }}</strong>{%- endcapture -%}
+  {%- if authors contains n -%}{%- assign authors = authors | replace: n, bold -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{{ authors }}

@@ -1,37 +1,43 @@
 ---
 layout: default
-title: Afshin Rahimi | Papers &amp; Talks
-picture: afshin
+title: Publications
+description: Publications, posters and talks by Afshin Rahimi.
 ---
-<div class="page-header">
-  <h3>Papers and Talks</h3>
-<blockquote><i>The solution to the problem changes the problem.<br/>&mdash;Unknown Writer</i></blockquote>
-</div>
-
-<h4>Papers</h4>
-{% for post in site.papers %}
-  {% include paper.html paper=post %}
-{% endfor %}
-<script src="https://bibbase.org/show?bib=https://dblp.org/pid/74/408-1.bib&jsonp=1"></script>
-
-<h4>Talks</h4>
-<p>
-
+<h1 class="page-title">Publications</h1>
+<p class="lede">
+  For a complete and up-to-date list, see
+  <a href="{{ site.author.scholar }}">Google Scholar</a> or <a href="{{ site.author.dblp }}">DBLP</a>.
+  <strong class="me">Bold</strong> marks my name in author lists.
 </p>
 
-{% for talk in site.talks %}
-<div class="media">
-  <a class="pull-left thumbnail" {%if talk.url %} href="{{ talk.url }}" {% endif %}>
-    <img class="media-object" src="img/talk/{{ talk.img }}" alt="">
-  </a>
-  <div class="media-body">
-    <strong>{{ talk.title }}</strong><br/>
-    {{ talk.detail }}
-    {% if talk.video %}<br/>
-      <a href="{{ talk.video }}"><span class="glyphicon glyphicon-film"></span></a> Video
-    {% endif %}
-  </div>
-</div>
-{% endfor %}
+{%- assign by_year = site.data.papers | group_by: "year" %}
+<nav class="year-index" aria-label="Jump to year">
+  {%- for g in by_year %}<a href="#y{{ g.name }}">{{ g.name }}</a>{% endfor %}
+</nav>
 
+{%- for g in by_year %}
+<section class="year-group" aria-labelledby="y{{ g.name }}">
+  <h2 class="year" id="y{{ g.name }}">{{ g.name }}</h2>
+  {%- for paper in g.items %}
+    {% include paper.html paper=paper %}
+  {%- endfor %}
+</section>
+{%- endfor %}
 
+<section class="section" aria-labelledby="talks">
+  <h2 id="talks">Talks and posters</h2>
+  <ul class="plain-list">
+    {%- for talk in site.data.talks %}
+    <li>
+      {%- if talk.url %}<a href="{{ talk.url }}">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}
+      <span class="muted">— {{ talk.detail }}</span>
+      {%- if talk.video %} · <a href="{{ talk.video }}">Video</a>{% endif %}
+    </li>
+    {%- endfor %}
+    <li>
+      <a href="https://drive.google.com/file/d/1EiQaSEP6KfvbI3Kogr18Beb0jRUkg21Q/view">PhD defence</a>
+      <span class="muted">— slides</span> ·
+      <a href="https://drive.google.com/open?id=1PeLZ_dFuLnWSlWaD1e1W4phe63OTfOrr">Thesis</a>
+    </li>
+  </ul>
+</section>

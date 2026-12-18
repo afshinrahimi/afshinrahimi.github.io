@@ -1,47 +1,41 @@
 ---
 layout: default
-title: Afshin Rahimi | Teaching
-picture: teaching
+title: Teaching
+description: Courses taught and students supervised by Afshin Rahimi.
 ---
-<div class="page-header">
-  <h3>Teaching and Supervision</h3>
-</div>
+<h1 class="page-title">Teaching and supervision</h1>
 
-<h4>Courses</h4>
-<dl class="dl-horizontal">
-  <dt>Semester 1 2019</dt><dd><a href="https://handbook.unimelb.edu.au/2019/subjects/comp30027">COMP30027 Machine Learning</a></dd>
-  <dt>Semester 1 2020</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=INFS7901&offer=53544c554331494e">INFS7901 Database Principles (Coordinator)</a></dd>
-  <dt>Semester 2 2020</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644">Data7001 Introduction to Data Science</a></dd>
-  <dt>Semester 1 2021</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=INFS7901&offer=53544c554331494e">INFS7901 Database Principles (Coordinator)</a></dd>
-  <dt>Semester 1 2021</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644">Data7001 Introduction to Data Science</a></dd>
-  <dt>Semester 2 2021</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644">Data7001 Introduction to Data Science (Coordinator)</a></dd>
-  <dt>Semester 2 2021</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205">BSAN7205 Business Analytics Foundations </a></dd>
-  <dt>Semester 1 2022</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001">Data7001 Introduction to Data Science (Coordinator)</a></dd>
-  <dt>Semester 1 2022</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205">BSAN7205 Business Analytics Foundations </a></dd>
-  <dt>Semester 2 2022</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001">Data7001 Introduction to Data Science</a></dd>
-  <dt>Semester 2 2022</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205">BSAN7205 Business Analytics Foundations </a></dd>
-  <dt>Semester 2 2022</dt><dd><a href="https://my.uq.edu.au/programs-courses/course.html?course_code=DATA2001">Data2001 Foundations of Data Science</a></dd>
+<section class="section" aria-labelledby="courses">
+  <h2 id="courses">Courses</h2>
+  <ol class="timeline">
+    {%- for t in site.data.teaching.courses %}
+    <li>
+      <div class="timeline-term">
+        {{ t.term }}
+        <span class="muted">{{ t.institution }}</span>
+      </div>
+      <ul class="course-list">
+        {%- for c in t.items %}
+        <li>
+          <a href="{{ c.url }}"><span class="course-code">{{ c.code }}</span> {{ c.name }}</a>
+          {%- if c.coordinator %} <span class="tag">Coordinator</span>{% endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
 
-
-</dl>
-
- 
-
-<h4>Students</h4>
-<ul>
-  <li> Xuyang Liu (MSc(CS)) </li>
-  <li> Robert Williamson (MSc(DS)) </li>
-  <li> Jelena Price (BSc(CS)) </li>
-  <li> Saeed Khan (PhD) </li>
-  <li> Han Ge (MSC(DS)) </li>
-  <li> Tejeshvini Ashre (MS(DS)) </li>
-  <li> Chien-chi Chen (MS(DS)) </li>
-  <li> Reia Natu (MS(DS)) </li>
-  <li> Matt Lee (BSc(CS))</li>
-  <li> Kaithe Zhu (MSc(CS) </li>
-  <li> Shashank Reddy Vangolu (MSc(DS)) </li>
-  <li>Gaurav Arora (MSc(CS) student; co-supervised with Tim Bladwin)</li>
-  <li>Karen Qu (MIT student; co-supervised with Tim Bladwin)</li>
-  <li>Fan Ye (MSc(CS) student; co-supervised with Tim Baldwin)</li>
-</ul>
-
+<section class="section" aria-labelledby="students">
+  <h2 id="students">Students</h2>
+  <ul class="students">
+    {%- for s in site.data.teaching.students %}
+    <li>
+      <span class="student-name">{{ s.name }}</span>
+      <span class="tag">{{ s.degree }}</span>
+      {%- if s.note %}<span class="muted student-note">{{ s.note }}</span>{% endif %}
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

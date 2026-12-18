@@ -1,0 +1,97 @@
+# Courses taught, newest first.
+courses:
+  - term: Semester 2, 2022
+    institution: The University of Queensland
+    items:
+      - code: DATA7001
+        name: Introduction to Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001
+      - code: BSAN7205
+        name: Business Analytics Foundations
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205
+      - code: DATA2001
+        name: Foundations of Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA2001
+  - term: Semester 1, 2022
+    institution: The University of Queensland
+    items:
+      - code: DATA7001
+        name: Introduction to Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001
+        coordinator: true
+      - code: BSAN7205
+        name: Business Analytics Foundations
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205
+  - term: Semester 2, 2021
+    institution: The University of Queensland
+    items:
+      - code: DATA7001
+        name: Introduction to Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644
+        coordinator: true
+      - code: BSAN7205
+        name: Business Analytics Foundations
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=BSAN7205
+  - term: Semester 1, 2021
+    institution: The University of Queensland
+    items:
+      - code: INFS7901
+        name: Database Principles
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=INFS7901&offer=53544c554331494e
+        coordinator: true
+      - code: DATA7001
+        name: Introduction to Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644
+  - term: Semester 2, 2020
+    institution: The University of Queensland
+    items:
+      - code: DATA7001
+        name: Introduction to Data Science
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=DATA7001&offer=53544c5543324644
+  - term: Semester 1, 2020
+    institution: The University of Queensland
+    items:
+      - code: INFS7901
+        name: Database Principles
+        url: https://my.uq.edu.au/programs-courses/course.html?course_code=INFS7901&offer=53544c554331494e
+        coordinator: true
+  - term: Semester 1, 2019
+    institution: The University of Melbourne
+    items:
+      - code: COMP30027
+        name: Machine Learning
+        url: https://handbook.unimelb.edu.au/2019/subjects/comp30027
+
+# Supervised students, in the order they were listed.
+students:
+  - name: Xuyang Liu
+    degree: MSc (CS)
+  - name: Robert Williamson
+    degree: MSc (DS)
+  - name: Jelena Price
+    degree: BSc (CS)
+  - name: Saeed Khan
+    degree: PhD
+  - name: Han Ge
+    degree: MSc (DS)
+  - name: Tejeshvini Ashre
+    degree: MS (DS)
+  - name: Chien-chi Chen
+    degree: MS (DS)
+  - name: Reia Natu
+    degree: MS (DS)
+  - name: Matt Lee
+    degree: BSc (CS)
+  - name: Kaithe Zhu
+    degree: MSc (CS)
+  - name: Shashank Reddy Vangolu
+    degree: MSc (DS)
+  - name: Gaurav Arora
+    degree: MSc (CS)
+    note: co-supervised with Tim Baldwin
+  - name: Karen Qu
+    degree: MIT
+    note: co-supervised with Tim Baldwin
+  - name: Fan Ye
+    degree: MSc (CS)
+    note: co-supervised with Tim Baldwin

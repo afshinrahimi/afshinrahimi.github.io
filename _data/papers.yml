@@ -1,0 +1,222 @@
+# Publications, newest first.
+# Fields: title, authors, year, venue, venue_url, track, img (img/paper/<img>.jpg),
+# url (paper), code, slides, video, award, selected, abstract
+
+- title: Fairness-aware Class Imbalanced Learning
+  authors: Shivashankar Subramanian, Afshin Rahimi, Timothy Baldwin, Trevor Cohn, Lea Frermann
+  year: 2021
+  venue: EMNLP 2021
+  venue_url: https://2021.emnlp.org/
+  track: Main Conference
+  img: emnlp2021
+  url: https://arxiv.org/abs/2109.10444
+  code: https://github.com/shivashankarrs/classimb_fairness
+  slides: https://docs.google.com/presentation/d/1hxSI99oOxUkZk1jSh-pHIqSvvYHNAYA3HMQGUWG3ws4/edit?usp=sharing
+  selected: true
+  abstract: >-
+    Class imbalance is a common challenge in many NLP tasks, and has clear
+    connections to bias, in that bias in training data often leads to higher
+    accuracy for majority groups at the expense of minority groups. However
+    there has traditionally been a disconnect between research on
+    class-imbalanced learning and mitigating bias, and only recently have the
+    two been looked at through a common lens. In this work we evaluate
+    long-tail learning methods for tweet sentiment and occupation
+    classification, and extend a margin-loss based approach with methods to
+    enforce fairness. We empirically show through controlled experiments that
+    the proposed approaches help mitigate both class imbalance and demographic
+    biases.
+
+- title: "WikiUMLS: Aligning UMLS to Wikipedia via Cross-lingual Neural Ranking"
+  authors: Afshin Rahimi, Timothy Baldwin, Karin Verspoor
+  year: 2020
+  venue: COLING 2020
+  venue_url: https://coling2020.org/
+  track: Main Conference
+  img: coling2020b
+  url: https://arxiv.org/abs/2005.01281
+  code: https://github.com/afshinrahimi/wikiumls
+  selected: true
+  abstract: >-
+    We present our work on aligning the Unified Medical Language System (UMLS)
+    to Wikipedia, to facilitate manual alignment of the two resources. We
+    propose a cross-lingual neural reranking model to match a UMLS concept with
+    a Wikipedia page, which achieves a recall@1 of 72%, a substantial
+    improvement of 20% over word- and char-level BM25, enabling manual
+    alignment with minimal effort. We release our resources, including ranked
+    Wikipedia pages for 700k UMLS concepts, and WikiUMLS, a dataset for
+    training and evaluation of alignment models between UMLS and Wikipedia.
+    This will provide easier access to Wikipedia for health professionals,
+    patients, and NLP systems, including in multilingual settings.
+
+- title: "IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP"
+  authors: Fajri Koto, Afshin Rahimi, Jey Han Lau, Timothy Baldwin
+  year: 2020
+  venue: COLING 2020
+  venue_url: https://coling2020.org/
+  track: Main Conference
+  img: coling2020a
+  url: https://arxiv.org/abs/2011.00677
+  code: https://indolem.github.io/
+  selected: true
+  abstract: >-
+    Although the Indonesian language is spoken by almost 200 million people and
+    the 10th most-spoken language in the world, it is under-represented in NLP
+    research. Previous work on Indonesian has been hampered by a lack of
+    annotated datasets, a sparsity of language resources, and a lack of
+    resource standardization. In this work, we release the IndoLEM dataset
+    comprising seven tasks for the Indonesian language, spanning morpho-syntax,
+    semantics, and discourse. We additionally release IndoBERT, a new
+    pre-trained language model for Indonesian, and evaluate it over IndoLEM, in
+    addition to benchmarking it against existing resources. Our experiments
+    show that IndoBERT achieves state-of-the-art performance over most of the
+    tasks in IndoLEM.
+
+- title: Massively Multilingual Transfer for NER
+  authors: Afshin Rahimi, Yuan Li, Trevor Cohn
+  year: 2019
+  venue: ACL 2019
+  venue_url: http://acl2019.org
+  track: Main Conference
+  img: acl2019
+  url: https://arxiv.org/abs/1902.00193
+  code: https://github.com/afshinrahimi/mmner
+  slides: https://docs.google.com/presentation/d/13y31FNC-LTwENdOiWUajVeusuE-sFgcmz3hO8qHdh90/edit?usp=sharing
+  selected: true
+  abstract: >-
+    In cross-lingual transfer, NLP models over one or more source languages are
+    applied to a low-resource target language. While most prior work has used a
+    single source model or a few carefully selected models, here we consider a
+    “massive” setting with many such models. This setting raises the problem of
+    poor transfer, particularly from distant languages. We propose two
+    techniques for modulating the transfer, suitable for zero-shot or few-shot
+    learning, respectively. Evaluating on named entity recognition, we show
+    that our techniques are much more effective than strong baselines,
+    including standard ensembling, and our unsupervised method rivals oracle
+    selection of the single best individual model.
+
+- title: Semi-supervised User Geolocation via Graph Convolutional Networks
+  authors: Afshin Rahimi, Trevor Cohn, Timothy Baldwin
+  year: 2018
+  venue: ACL 2018
+  venue_url: http://acl2018.org
+  track: Main Conference
+  img: acl2018
+  url: https://arxiv.org/abs/1804.08049
+  code: https://github.com/afshinrahimi/geographconv
+  slides: https://drive.google.com/file/d/1lW_hryCtGp0xkHg37MsAykVW7zuuKeMx/view?usp=sharing
+  selected: true
+  abstract: >-
+    Social media user geolocation is vital to many applications such as event
+    detection. In this paper, we propose GCN, a multiview geolocation model
+    based on Graph Convolutional Networks, that uses both text and network
+    context. We compare GCN to the state-of-the-art, and to two baselines we
+    propose, and show that our model achieves or is competitive with the
+    state-of-the-art over three benchmark geolocation datasets when sufficient
+    supervision is available. We also evaluate GCN under a minimal supervision
+    scenario, and show it outperforms baselines. We find that highway network
+    gates are essential for controlling the amount of useful neighbourhood
+    expansion in GCN.
+
+- title: Continuous Representation of Location for Geolocation and Lexical Dialectology using Mixture Density Networks
+  authors: Afshin Rahimi, Timothy Baldwin, Trevor Cohn
+  year: 2017
+  venue: EMNLP 2017
+  venue_url: http://emnlp2017.net
+  track: Main Conference
+  img: emnlp2017
+  url: https://drive.google.com/open?id=0B9ZfPKPvp-JickpYa0drZWQxcHc
+  code: https://github.com/afshinrahimi/geomdn
+  slides: https://drive.google.com/file/d/0B9ZfPKPvp-Jic01JekJQc0ZJc0VzSFUwNG5TaEo2TndSdXBZ/view?usp=sharing&resourcekey=0-dBMDtTZfRAjjPZ1PuTI4Cg
+  selected: true
+  abstract: >-
+    We propose a method for embedding two-dimensional locations in a continuous
+    vector space using a neural network-based model incorporating mixtures of
+    Gaussian distributions, presenting two model variants for text-based
+    geolocation and lexical dialectology. Evaluated over Twitter data, the
+    proposed model outperforms conventional regression-based geolocation and
+    provides a better estimate of uncertainty. We also show the effectiveness
+    of the representation for predicting words from location in lexical
+    dialectology, and evaluate it using the DARE dataset.
+
+- title: A Neural Model for User Geolocation and Lexical Dialectology
+  authors: Afshin Rahimi, Trevor Cohn, Timothy Baldwin
+  year: 2017
+  venue: ACL 2017
+  venue_url: http://acl2017.org
+  track: Short papers
+  img: acl2017
+  url: https://arxiv.org/abs/1704.04008
+  code: https://github.com/afshinrahimi/acl2017
+  award: Outstanding paper
+  selected: true
+  abstract: >-
+    We propose a simple yet effective text-based user geolocation model based
+    on a neural network with one hidden layer, which achieves state of the art
+    performance over three Twitter benchmark geolocation datasets, in addition
+    to producing word and phrase embeddings in the hidden layer that we show to
+    be useful for detecting dialectal terms. As part of our analysis of
+    dialectal terms, we release DAREDS, a dataset for evaluating dialect term
+    detection methods.
+
+- title: pigeo, A Python Geotagging Tool
+  authors: Afshin Rahimi, Trevor Cohn, Timothy Baldwin
+  year: 2016
+  venue: ACL 2016
+  venue_url: http://acl2016.org
+  track: Demonstration papers
+  img: acl2016
+  url: https://aclanthology.org/P16-4022
+  code: https://github.com/afshinrahimi/pigeo
+  video: https://www.youtube.com/watch?v=QiV_ow7k2J4
+  selected: true
+  abstract: >-
+    We present pigeo, a Python geolocation prediction tool that predicts a
+    location for a given text input or Twitter user. We discuss the design,
+    implementation and application of pigeo, and empirically evaluate it.
+    pigeo is able to geolocate informal text and is a very useful tool for
+    users who require a free and easy-to-use, yet accurate geolocation service
+    based on pre-trained models. Additionally, users can train their own models
+    easily using pigeo’s API.
+
+- title: Twitter User Geolocation Using a Unified Text and Network Prediction Model
+  authors: Afshin Rahimi, Trevor Cohn, Timothy Baldwin
+  year: 2015
+  venue: ACL 2015
+  venue_url: http://acl2015.org
+  track: Short papers
+  img: acl2015
+  url: https://aclanthology.org/P15-2104
+  code: https://github.com/afshinrahimi/geolocation/
+  poster: https://drive.google.com/open?id=0B9ZfPKPvp-JieG45QmgtS3pWTTA
+  selected: true
+  abstract: >-
+    We propose a label propagation approach to geolocation prediction based on
+    Modified Adsorption, with two enhancements: (1) the removal of “celebrity”
+    nodes to increase location homophily and boost tractability; and (2) the
+    incorporation of text-based geolocation priors for test users. Experiments
+    over three Twitter benchmark datasets achieve state-of-the-art results, and
+    demonstrate the effectiveness of the enhancements.
+
+- title: Exploiting Text and Network Context for Geolocation of Social Media Users
+  authors: Afshin Rahimi, Duy Vu, Trevor Cohn, Timothy Baldwin
+  year: 2015
+  venue: NAACL-HLT 2015
+  venue_url: http://naacl.org/naacl-hlt-2015/
+  track: Short papers
+  img: naacl2015
+  url: https://aclanthology.org/N15-1153
+  code: https://github.com/afshinrahimi/geolocation/
+  poster: https://drive.google.com/open?id=0B9ZfPKPvp-JiYnp6Q01wa1FfN3M
+  selected: true
+  abstract: >-
+    Research on automatically geolocating social media users has conventionally
+    been based on the text content of posts from a given user or the social
+    network of the user, with very little crossover between the two, and no
+    benchmarking of the two approaches over comparable datasets. We bring the
+    two threads of research together in first proposing a text-based method
+    based on adaptive grids, followed by a hybrid network- and text-based
+    method. Evaluating over three Twitter datasets, we show that the empirical
+    difference between text- and network-based methods is not great, and that
+    hybridisation of the two is superior to the component methods, especially
+    in contexts where the user graph is not well connected. We achieve
+    state-of-the-art results on all three datasets.

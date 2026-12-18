@@ -1,0 +1,64 @@
+# News items, newest first. HTML is allowed.
+- After three good years at UQ, I'm joining <strong>Amazon</strong> to work on exciting user-facing projects.
+
+- >-
+  <strong>Class imbalance</strong> and <strong>fairness</strong> are often studied separately. Our new EMNLP 2021 paper,
+  “Fairness-aware Class Imbalanced Learning”, tries to bridge the gap.
+  <a href="https://arxiv.org/abs/2109.10444">Paper</a> ·
+  <a href="https://docs.google.com/presentation/d/1hxSI99oOxUkZk1jSh-pHIqSvvYHNAYA3HMQGUWG3ws4/edit?usp=sharing">Slides</a> ·
+  <a href="https://github.com/shivashankarrs/classimb_fairness">Code</a>
+
+- >-
+  Two papers accepted to COLING 2020: one on
+  <a href="https://arxiv.org/abs/2005.01281">aligning Wikipedia and UMLS</a>, and another on
+  <a href="https://arxiv.org/abs/2011.00677">Indonesian pretrained models and benchmarks</a>.
+
+- Paper with Gaurav Arora at ALTA 2019 on catastrophic forgetting in NLP applications.
+
+- >-
+  I joined The University of Queensland as a Lecturer (Assistant Professor).
+  If you're interested in working with me on NLP, social media or health, please email me.
+
+- >-
+  There are more than <strong>6000</strong> languages without any annotation. Our
+  <a href="https://arxiv.org/abs/1902.00193">ACL 2019 paper</a> is on transfer learning
+  (few-shot and zero-shot NER) for those languages.
+  <a href="https://docs.google.com/presentation/d/13y31FNC-LTwENdOiWUajVeusuE-sFgcmz3hO8qHdh90/edit?usp=sharing">Slides</a>
+
+- >-
+  Geotagged data is scarce. Our <a href="https://arxiv.org/abs/1804.08049">ACL 2018 paper</a> is on
+  semi-supervised user geolocation using graph convolutional networks.
+  <a href="https://drive.google.com/file/d/1lW_hryCtGp0xkHg37MsAykVW7zuuKeMx/view?usp=sharing">Slides</a>
+
+- >-
+  I defended my PhD and submitted my
+  <a href="https://drive.google.com/open?id=1PeLZ_dFuLnWSlWaD1e1W4phe63OTfOrr">thesis</a>.
+  <a href="https://drive.google.com/file/d/1EiQaSEP6KfvbI3Kogr18Beb0jRUkg21Q/view">Slides</a>
+
+- >-
+  Our <a href="https://drive.google.com/open?id=0B9ZfPKPvp-JickpYa0drZWQxcHc">EMNLP 2017 paper</a> on using
+  mixture density networks for geolocation and RBF networks for lexical dialectology is published.
+  <a href="https://github.com/afshinrahimi/geomdn">Code</a> ·
+  <a href="https://drive.google.com/file/d/0B9ZfPKPvp-Jic01JekJQc0ZJc0VzSFUwNG5TaEo2TndSdXBZ/view?usp=sharing&resourcekey=0-dBMDtTZfRAjjPZ1PuTI4Cg">Slides</a>
+
+- >-
+  Our <a href="https://arxiv.org/abs/1704.04008">ACL 2017 paper</a> on geolocation (predict location given text)
+  and lexical dialectology (predict text given location) uses both network and text information for
+  geolocation, and uses the geolocation model to retrieve dialect words within the U.S.
+  <a href="https://github.com/afshinrahimi/acl2017">Code and evaluation dataset</a>.
+  <span class="award">Selected as an outstanding paper</span>
+
+- >-
+  The <a href="https://www.youtube.com/watch?v=QiV_ow7k2J4">YouTube demo</a> of our geolocation tool
+  <a href="https://github.com/afshinrahimi/pigeo">pigeo</a> is out. The
+  <a href="https://aclanthology.org/P16-4022">paper</a> is published at ACL 2016 (demonstration papers).
+
+- >-
+  <a href="https://aclanthology.org/P15-2104">Our paper</a> on geolocation of social media users is accepted at
+  <a href="http://acl2015.org">ACL 2015</a>. We use the social relationships and tweet content of Twitter users to
+  find where they live.
+
+- >-
+  <a href="https://aclanthology.org/N15-1153">Our paper</a> on geolocation of social media users is accepted at
+  <a href="http://naacl.org/naacl-hlt-2015/">NAACL 2015</a>. We use the social relationships and tweet content of
+  Twitter users to find where they live.
