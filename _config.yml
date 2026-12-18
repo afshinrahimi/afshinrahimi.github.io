@@ -1,8 +1,8 @@
 # Site settings
 title: Afshin Rahimi
 description: >-
-  Afshin Rahimi, Senior Applied Scientist at Amazon. Research in natural
-  language processing, social network analysis and machine learning.
+  Afshin Rahimi, Senior Applied Scientist at Amazon AGI, working on web search,
+  information retrieval and retrieval-augmented generation (RAG).
 url: https://afshinrahimi.github.io
 baseurl: ""
 timezone: US/Eastern
@@ -11,7 +11,7 @@ markdown: kramdown
 author:
   name: Afshin Rahimi
   role: Senior Applied Scientist
-  org: Amazon, Alexa
+  org: Amazon AGI
   org_url: https://amazon.com
   previous: Lecturer (Assistant Professor), The University of Queensland
   photo: /img/nav/afshin.jpg
